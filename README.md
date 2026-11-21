@@ -37,6 +37,14 @@ python figures/make_figures.py      # -> figures/out/*.pdf and figures/out/paper
 | Extended Data Fig. 2 | `figures/make_figures.py` | `figures/hardware_drawings/` |
 | Extended Data Fig. 3 | `figures/make_figures.py` | `results/probes_perturbation/` |
 
+The checks of the generated explanations and of the closed-loop PWM changes reported in the Results
+are reproduced by a second script. It reads only files in this repository, needs no third-party
+package and writes `results/explanations/explanation_checks.json`.
+
+```bash
+python analysis/explanation_checks.py
+```
+
 ## Models in the paper
 
 | Model | Training data | Training code | Results |
@@ -69,8 +77,10 @@ code/
 hydro_testbed/          Online hardware evaluation (run_hydro.py), data-collection script, the three runs
 analysis/
   representations.py    Prompt-representation extraction (needs weights) and silhouette / CKA / PCA
+  explanation_checks.py Checks of generated explanations and closed-loop PWM changes
 results/
   simulation/           Reactor and turbine sweeps: generated actions and simulator outcomes
+  explanations/         Output of analysis/explanation_checks.py
   representations/      Silhouette and CKA by depth, final-layer PCA, the 1,350 prompts per model
   probes_perturbation/  Linear-probe scores by depth and reactor objective-perturbation results
 training_logs/          Per-model training records
