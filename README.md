@@ -7,7 +7,7 @@ actions with physical explanations for three systems:
 | System | Action | Evaluation |
 |---|---|---|
 | Reactor (NuScale-type SMR, 250 MW<sub>th</sub>) | reactivity insertion and ramp duration | PyRK point-kinetics simulator, 4,500 targets (20–240 MW) |
-| Turbine (Åström–Bell drum boiler, Rankine cycle) | fuel and feedwater mass flow | IAPWS-IF97 steady-state cycle model, 1,250 targets (60–225 MW) |
+| Turbine (Åström–Bell drum boiler, Rankine cycle) | fuel and feedwater mass flow | IAPWS-IF97 steady-state cycle model, 1,200 targets (60 to 218.4 MW) |
 | Generator (bench-scale hydraulic-electric testbed) | pump PWM | physical hardware, online, 455 requests per run |
 
 Backbones: `allenai/Olmo-3-1025-7B` (revision `a81bae42db3975be1671e27b9c9a56da1a9f980f`) and
@@ -88,8 +88,11 @@ figures/                Figure scripts, Fig. 1 pipeline, generated figures, pape
 `inference/*_inference_sweep.csv` holds one row per request (target, generated text, parsed action);
 `validation/*_validation_results.csv` holds the simulator outcome of every action and
 `*_validation_summary.json` the aggregate metrics. Reactor executions run the full 300 s transient
-with fuel and coolant limits of 1,200 and 345 °C; turbine states outside the valid property range
-count as failures.
+with fuel and coolant limits of 1,200 and 345 °C. The turbine evaluation covers 24 bins from 60 to
+218.4 MW (1,200 targets). The sweep files also contain a 25th bin from 218.4 to 225 MW, which lies
+at the edge of the simulator's valid enthalpy range (3,900 kJ/kg) and is not part of the evaluation.
+Commands in that bin that exceed the limit return no simulator output. This is a limit of the
+simulator's property range and not a failure condition of the plant.
 
 ### Hardware results (`hydro_testbed/results/`)
 

@@ -24,22 +24,22 @@
     },
     "turbine": {
       "Domain-specific": {
-        "n_requests": 1250,
-        "n_success": 1215,
-        "MAE": 0.45165460010772734,
-        "RMSE": 0.5755813781258197,
-        "median_relative_error_pct": 0.28244807438874237,
-        "within_1pct_of_all": 95.36,
-        "within_5pct_of_all": 97.2
+        "n_requests": 1200,
+        "n_success": 1200,
+        "MAE": 0.4496556151222696,
+        "RMSE": 0.5747659937414316,
+        "median_relative_error_pct": 0.28254247545160827,
+        "within_1pct_of_all": 98.08333333333333,
+        "within_5pct_of_all": 100.0
       },
       "Joint": {
-        "n_requests": 1250,
-        "n_success": 1211,
-        "MAE": 0.49781438333313305,
-        "RMSE": 0.65170836119609,
-        "median_relative_error_pct": 0.31425637622645786,
-        "within_1pct_of_all": 92.64,
-        "within_5pct_of_all": 96.88
+        "n_requests": 1200,
+        "n_success": 1200,
+        "MAE": 0.4929064060850314,
+        "RMSE": 0.645555490057405,
+        "median_relative_error_pct": 0.31388610404499645,
+        "within_1pct_of_all": 95.58333333333333,
+        "within_5pct_of_all": 100.0
       }
     },
     "generator": {

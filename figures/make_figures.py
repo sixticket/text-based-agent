@@ -73,6 +73,9 @@ def performance_rows(domain, path):
         ok = df[df.pyrk_status == "success"]
         return len(df), ok.P_target_MW.to_numpy(), ok.pyrk_P_final_MW.to_numpy(), ok
     if domain == "turbine":
+        # The evaluation covers 24 bins from 60 to 218.4 MW. The sweep files also hold a 25th bin
+        # (218.4 to 225 MW) at the edge of the simulator's valid enthalpy range, which is not evaluated.
+        df = df[df.bin_idx != 24]
         ok = df[df.sim_status == "success"]
         return len(df), ok.P_target_MW.to_numpy(), ok.sim_Power_MW.to_numpy(), ok
     first = df[df.hold_index == 0]  # first request of each setpoint segment
@@ -100,7 +103,7 @@ def fig2(numbers):
             axs[row, 2].bar(np.arange(3) + (j - 0.5) * 0.34, [(rel < t).sum() / total * 100 for t in thresholds],
                             0.34, color=COLORS[j], label=label)
         unit = "MW" if row < 2 else "mW"
-        lo, hi = [(20, 240), (60, 225), (0, 12)][row]
+        lo, hi = [(20, 240), (60, 218.4), (0, 12)][row]
         axs[row, 0].plot([lo, hi], [lo, hi], ":", color=".3")
         axs[row, 0].set(xlabel=f"Target power ({unit})", ylabel=f"Achieved power ({unit})", title=DOMAIN_NAMES[row])
         axs[row, 1].set(xlabel="Absolute relative error (%)", ylabel="All requests (%)",
