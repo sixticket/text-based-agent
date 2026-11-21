@@ -1,0 +1,114 @@
+{
+  "turbine_joint_olmo": {
+    "requests": 1200,
+    "action_values_restated_and_equal": 1200,
+    "thermal_input_stated": 1200,
+    "thermal_input_discrepancy_pct_mean": 0.10418050141591872,
+    "thermal_input_discrepancy_pct_max": 0.7545494895694634
+  },
+  "reactor_joint_olmo": {
+    "requests": 4500,
+    "final_fuel_temperature_MAE_C": 0.38892001493969813,
+    "final_fuel_temperature_max_error_C": 1.7581798424288309,
+    "minimum_coolant_temperature_MAE_C": 0.08372598573577954,
+    "minimum_coolant_temperature_max_error_C": 0.3327696255926753,
+    "distinct_rationale_texts": 98,
+    "assessment_lines": {
+      "SAFE AND APPROPRIATE": 4500
+    }
+  },
+  "generator": {
+    "joint_olmo": {
+      "requests": 455,
+      "pwm_restated_and_equal": 455,
+      "voltage_and_current_stated": 326,
+      "voltage_MAE_V": 0.018201282208588958,
+      "current_MAE_mA": 0.6244448466257669,
+      "explanations_citing_a_current_state_value": 1
+    },
+    "joint_granite": {
+      "requests": 455,
+      "pwm_restated_and_equal": 455,
+      "voltage_and_current_stated": 294,
+      "voltage_MAE_V": 0.015052204081632653,
+      "current_MAE_mA": 0.38427626530612247,
+      "explanations_citing_a_current_state_value": 7
+    },
+    "generator_only_olmo": {
+      "requests": 455,
+      "pwm_restated_and_equal": 455,
+      "voltage_and_current_stated": 124,
+      "voltage_MAE_V": 0.017831306451612905,
+      "current_MAE_mA": 0.601008064516129,
+      "explanations_citing_a_current_state_value": 4
+    }
+  },
+  "closed_loop": {
+    "joint_olmo": {
+      "segments": 91,
+      "pwm_changes_after_error_above_threshold": 75,
+      "error_reducing_changes": 75,
+      "error_increasing_changes": 0,
+      "segments_with_a_pwm_change": 61,
+      "segments_with_pwm_held": 30,
+      "MAE_by_request_position_changed_mW": [
+        0.7655208852459017,
+        0.3991607868852459,
+        0.33471739344262297,
+        0.305919393442623,
+        0.3113413606557377
+      ],
+      "MAE_by_request_position_held_mW": [
+        0.33085963333333335,
+        0.3921112333333333,
+        0.36288553333333334,
+        0.39508116666666665,
+        0.4384320333333333
+      ]
+    },
+    "joint_granite": {
+      "segments": 91,
+      "pwm_changes_after_error_above_threshold": 74,
+      "error_reducing_changes": 74,
+      "error_increasing_changes": 0,
+      "segments_with_a_pwm_change": 64,
+      "segments_with_pwm_held": 27,
+      "MAE_by_request_position_changed_mW": [
+        0.58324053125,
+        0.134217296875,
+        0.11821715625,
+        0.11618784375,
+        0.10895996875
+      ],
+      "MAE_by_request_position_held_mW": [
+        0.19519848148148147,
+        0.1922195185185185,
+        0.20358507407407408,
+        0.1960928888888889,
+        0.19147555555555557
+      ]
+    },
+    "generator_only_olmo": {
+      "segments": 91,
+      "pwm_changes_after_error_above_threshold": 64,
+      "error_reducing_changes": 64,
+      "error_increasing_changes": 0,
+      "segments_with_a_pwm_change": 49,
+      "segments_with_pwm_held": 42,
+      "MAE_by_request_position_changed_mW": [
+        1.0450386734693877,
+        0.3376951836734694,
+        0.23090973469387754,
+        0.22563973469387755,
+        0.205617306122449
+      ],
+      "MAE_by_request_position_held_mW": [
+        0.3902788095238095,
+        0.4035293095238095,
+        0.41868116666666666,
+        0.4154268095238095,
+        0.4423028333333333
+      ]
+    }
+  }
+}
