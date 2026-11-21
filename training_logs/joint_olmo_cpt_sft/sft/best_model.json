@@ -1,0 +1,7 @@
+{
+  "best_step": 4400,
+  "best_eval_loss": 0.53610759973526,
+  "completed_step": 4500,
+  "original_checkpoint": "checkpoint-4400",
+  "retention": "best_only_model_weights"
+}

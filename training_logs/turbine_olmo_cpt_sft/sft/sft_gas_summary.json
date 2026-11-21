@@ -1,0 +1,31 @@
+{
+  "experiment": "SFT_gas",
+  "timestamp": "2026-09-01T03:15:17.260648",
+  "model": "/work/hdd/bhqp/yplee/last_experiment/trained_model/gas/final",
+  "hyperparameters": {
+    "max_seq_len": 2048,
+    "batch_size": 4,
+    "grad_accum": 4,
+    "effective_batch_size": 16,
+    "learning_rate": 1e-05,
+    "num_epochs": 3,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "lr_scheduler": "cosine",
+    "optimizer": "adamw_torch",
+    "precision": "bf16",
+    "seed": 42,
+    "numerical_loss_weight": 2.0,
+    "numerical_token_count": 1110
+  },
+  "dataset": {
+    "train_samples": 8000,
+    "val_samples": 2000
+  },
+  "results": {
+    "train_loss": 2.389573,
+    "train_runtime_s": 17288.6,
+    "train_samples_per_sec": 1.39,
+    "total_steps": 1500
+  }
+}

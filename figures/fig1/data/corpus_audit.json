@@ -1,0 +1,47 @@
+{
+ "reactor_duration_gt40": 13,
+ "examples": [
+  [
+   "train",
+   "nuclear_5598",
+   1000.0
+  ],
+  [
+   "train",
+   "nuclear_8846",
+   1000.0
+  ],
+  [
+   "train",
+   "nuclear_1080",
+   1000.0
+  ],
+  [
+   "train",
+   "nuclear_9316",
+   1000.0
+  ],
+  [
+   "train",
+   "nuclear_6696",
+   1000.0
+  ]
+ ],
+ "reactor_unparsed": 7,
+ "unparsed_examples": [
+  [
+   "train",
+   "nuclear_7317"
+  ],
+  [
+   "train",
+   "nuclear_627"
+  ],
+  [
+   "train",
+   "nuclear_4042"
+  ]
+ ],
+ "turbine_zero_target": 2399,
+ "turbine_zero_flows": 655
+}

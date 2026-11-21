@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "model": "../trained_model/three_domain_state/olmo/sft/final",
+  "requests": 455,
+  "levels_mW": [
+    0.05,
+    0.2,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0
+  ],
+  "invalid_outputs": 0,
+  "saturated_requests": 20,
+  "power_error_mW": {
+    "MAE": 0.4103238175824176,
+    "RMSE": 0.5966291635250824,
+    "median": 0.244952,
+    "max": 2.048814,
+    "bias": 0.2742951582417582
+  },
+  "first_request_after_change": {
+    "n": 91,
+    "MAE_mW": 0.6222259670329671,
+    "MAE_up_mW": 0.6408075217391305,
+    "MAE_down_mW": 0.603231488888889
+  },
+  "settling": {
+    "tolerance_mW": 0.2,
+    "segments": 91,
+    "settled_fraction": 0.6813186813186813,
+    "median_settling_s": 13.750000000000028,
+    "max_settling_s": 36.59999999999991
+  },
+  "model_seconds": {
+    "mean": 4.861989010989011,
+    "max": 6.155
+  },
+  "parameters_updated": false,
+  "worst_transitions": [
+    {
+      "from": 12.0,
+      "to": 6.0,
+      "abs_error_mW": 2.049
+    },
+    {
+      "from": 0.5,
+      "to": 6.0,
+      "abs_error_mW": 1.963
+    },
+    {
+      "from": 0.2,
+      "to": 1.0,
+      "abs_error_mW": 1.937
+    },
+    {
+      "from": 12.0,
+      "to": 4.0,
+      "abs_error_mW": 1.802
+    },
+    {
+      "from": 1.0,
+      "to": 10.0,
+      "abs_error_mW": 1.767
+    }
+  ]
+}

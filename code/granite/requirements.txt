@@ -1,0 +1,18 @@
+# PyTorch is supplied by DeltaAI's python/miniforge3_pytorch module.
+# Granite 4.2's published config records Transformers 4.57.1.
+transformers==4.57.1
+accelerate>=1.4,<2
+datasets>=3,<5
+huggingface_hub>=0.34,<2
+safetensors>=0.5
+numpy<=1.26.4
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
+tqdm>=4.66
+pyXSteam>=0.4.9
+pint<0.24
+tables>=3.9
+matplotlib>=3.8
+bokeh>=3.4
+six>=1.16
+setuptools<81

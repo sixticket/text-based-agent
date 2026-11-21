@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1120" height="740" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1120 740" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1120" height="740"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-740)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="38" y="696" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1392) scale(1,-1)">12 V pump power and generator measurement</text>
+			<text x="38" y="673" style="font-family: Helvetica; font-size: 10px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1346) scale(1,-1)">High-current wiring is routed through WAGO and screw terminals; only logic and sensing use the breadboard</text>
+			<path d="M 38,660 L 1082,660 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="42" y="505" width="135" height="78" rx="7" ry="7" style="stroke: rgb(76%,22%,19%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,95%,95%); fill-rule: evenodd;"/>
+			<text x="76.7915" y="563" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(76%,22%,19%); stroke:none;" transform="translate(0,1126) scale(1,-1)">12 V adapter</text>
+			<text x="77.13624999999999" y="546" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1092) scale(1,-1)">12.5 V measured</text>
+			<rect x="235" y="550" width="125" height="58" rx="7" ry="7" style="stroke: rgb(76%,22%,19%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(100%,95%,95%); fill-rule: evenodd;"/>
+			<text x="263.7245" y="588" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(76%,22%,19%); stroke:none;" transform="translate(0,1176) scale(1,-1)">+12 V WAGO</text>
+			<rect x="235" y="460" width="125" height="58" rx="7" ry="7" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="266.029" y="498" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,996) scale(1,-1)">GND WAGO</text>
+			<polyline points="177 550, 235 579" style="stroke: rgb(76%,22%,19%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="235 579, 227.0144 579.4793, 230.5921 572.3239" style="stroke: rgb(76%,22%,19%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,22%,19%); fill-rule: evenodd;"/>
+			<polyline points="177 538, 235 489" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="235 489, 232.2891 496.5267, 227.1262 490.4156" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,12%,16%); fill-rule: evenodd;"/>
+			<rect x="430" y="520" width="145" height="104" rx="7" ry="7" style="stroke: rgb(14%,52%,29%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,98%,96%); fill-rule: evenodd;"/>
+			<text x="479.26800000000003" y="604" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(14%,52%,29%); stroke:none;" transform="translate(0,1208) scale(1,-1)">BTS7960</text>
+			<text x="475.92475" y="587" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1174) scale(1,-1)">B+ / B- supply</text>
+			<text x="474.98125" y="576" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1152) scale(1,-1)">M+ / M- output</text>
+			<text x="455.61825" y="565" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1130) scale(1,-1)">RPWM = GPIO18, 1 kHz</text>
+			<rect x="650" y="535" width="135" height="76" rx="7" ry="7" style="stroke: rgb(14%,52%,29%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,98%,96%); fill-rule: evenodd;"/>
+			<text x="693.058" y="591" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(14%,52%,29%); stroke:none;" transform="translate(0,1182) scale(1,-1)">DC pump</text>
+			<text x="697.423" y="574" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1148) scale(1,-1)">Red -&gt; M+</text>
+			<text x="693.768" y="563" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1126) scale(1,-1)">Yellow -&gt; M-</text>
+			<polyline points="360 579, 430 579" style="stroke: rgb(76%,22%,19%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="430 579, 423.0718 583, 423.0718 575" style="stroke: rgb(76%,22%,19%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,22%,19%); fill-rule: evenodd;"/>
+			<polyline points="360 489, 405 489, 405 543, 430 543" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="430 543, 423.0718 547, 423.0718 539" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,12%,16%); fill-rule: evenodd;"/>
+			<polyline points="575 570, 650 570" style="stroke: rgb(14%,52%,29%); stroke-linecap: butt; stroke-width: 2.7; fill: None; fill-rule: evenodd;"/>
+			<polygon points="650 570, 643.0718 574, 643.0718 566" style="stroke: rgb(14%,52%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,52%,29%); fill-rule: evenodd;"/>
+			<rect x="665" y="615" width="120" height="20" rx="10" ry="10" style="stroke: rgb(14%,52%,29%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(14%,52%,29%); fill-rule: evenodd; fill-opacity: 0.12;"/>
+			<text x="684.328" y="621" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(14%,52%,29%); stroke:none;" transform="translate(0,1242) scale(1,-1)">Action: PWM 0-100 %</text>
+			<rect x="42" y="235" width="135" height="76" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="74.663" y="291" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,582) scale(1,-1)">Micro turbine</text>
+			<text x="93.20125" y="274" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,548) scale(1,-1)">RED = +</text>
+			<text x="79.61824999999999" y="263" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,526) scale(1,-1)">BLACK = return</text>
+			<rect x="245" y="225" width="150" height="96" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="301.355" y="301" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,602) scale(1,-1)">INA219</text>
+			<text x="286.81175" y="284" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,568) scale(1,-1)">VIN+ / VIN- shunt</text>
+			<text x="302.9915" y="273" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,546) scale(1,-1)">I2C 0x40</text>
+			<text x="296.2595" y="262" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,524) scale(1,-1)">VCC = 3.3 V</text>
+			<rect x="470" y="235" width="140" height="76" rx="7" ry="7" style="stroke: rgb(46%,33%,64%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(97%,96%,98%); fill-rule: evenodd;"/>
+			<text x="506.3785" y="291" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(46%,33%,64%); stroke:none;" transform="translate(0,582) scale(1,-1)">47 ohm / 5 W</text>
+			<text x="502.447" y="274" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,548) scale(1,-1)">Fixed electrical load</text>
+			<polyline points="177 285, 245 285" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="245 285, 238.0718 289, 238.0718 281" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<text x="202.556" y="294" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,588) scale(1,-1)">RED</text>
+			<polyline points="395 274, 470 274" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="470 274, 463.0718 278, 463.0718 270" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<polyline points="610 274, 665 274, 665 208, 110 208, 110 235" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 2.1; fill: None; fill-rule: evenodd;"/>
+			<polygon points="110 235, 106 228.0718, 114 228.0718" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,12%,16%); fill-rule: evenodd;"/>
+			<text x="252.0535" y="193" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,386) scale(1,-1)">Turbine BLACK is tied to common GND to reference INA219 bus voltage.</text>
+			<rect x="695" y="285" width="135" height="20" rx="10" ry="10" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(9%,41%,66%); fill-rule: evenodd; fill-opacity: 0.12;"/>
+			<text x="717.7" y="291" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,582) scale(1,-1)">Measured: V, I, P = V x I</text>
+			<rect x="840" y="145" width="240" height="463" rx="7" ry="7" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="860" y="578" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1156) scale(1,-1)">Design constraints</text>
+			<text x="860" y="550" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1100) scale(1,-1)">- One 12 V adapter feeds the pump</text>
+			<text x="860" y="529" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1058) scale(1,-1)">  through the BTS7960 driver.</text>
+			<text x="860" y="508" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1016) scale(1,-1)">- 12 V negative and Pi GND share</text>
+			<text x="860" y="487" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,974) scale(1,-1)">  one common reference.</text>
+			<text x="860" y="466" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,932) scale(1,-1)">- Motor current bypasses the</text>
+			<text x="860" y="445" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,890) scale(1,-1)">  breadboard.</text>
+			<text x="860" y="424" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,848) scale(1,-1)">- Pump remains LOW before the</text>
+			<text x="860" y="403" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,806) scale(1,-1)">  12 V adapter is energized and</text>
+			<text x="860" y="382" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,764) scale(1,-1)">  is forced LOW on every exit.</text>
+			<text x="860" y="361" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,722) scale(1,-1)">- Software interlock: pressure</text>
+			<text x="860" y="340" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,680) scale(1,-1)">  &gt;= 10 PSI aborts the run.</text>
+			<text x="860" y="319" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,638) scale(1,-1)">- Fixed 47 ohm load; no load</text>
+			<text x="860" y="298" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,596) scale(1,-1)">  switching, battery or LEDs.</text>
+			<text x="860" y="277" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,554) scale(1,-1)">- Leak / restriction fault hardware</text>
+			<text x="860" y="256" style="font-family: Helvetica; font-size: 9.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,512) scale(1,-1)">  was not used in this study.</text>
+			<path d="M 38,34 L 1082,34 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="38" y="17" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,34) scale(1,-1)">Fig. 4. 12 V pump distribution and fixed-load generator measurement.</text>
+			<text x="1015.853" y="17" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,34) scale(1,-1)">Figure set page 4</text>
+		</g>
+	</g>
+</svg>

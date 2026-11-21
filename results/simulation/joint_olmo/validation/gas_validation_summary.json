@@ -1,0 +1,17 @@
+{
+  "domain": "gas_boiler",
+  "simulator": "PyXSteam (Astrom-Bell configuration)",
+  "total_predictions": 1250,
+  "parseable": 1250,
+  "valid_actions": 1250,
+  "sim_success": 1211,
+  "sim_failed": 39,
+  "runtime_s": 0.1,
+  "R2": 0.9998008468659192,
+  "MAE_MW": 0.49781438333313355,
+  "RMSE_MW": 0.6517083611960901,
+  "MAPE_pct": 0.37968401972607463,
+  "within_0.5pct": 866,
+  "within_1pct": 1158,
+  "within_5pct": 1211
+}

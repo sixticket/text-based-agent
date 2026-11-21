@@ -1,0 +1,10 @@
+accelerate>=1.0
+datasets>=3.0
+google-genai>=1.0
+matplotlib>=3.8
+numpy>=1.26
+python-dotenv>=1.0
+scikit-learn>=1.4
+torch>=2.4
+tqdm>=4.66
+transformers>=4.48

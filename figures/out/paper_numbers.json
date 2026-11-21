@@ -1,0 +1,204 @@
+{
+  "fig2": {
+    "reactor": {
+      "Domain-specific": {
+        "n_requests": 4500,
+        "n_success": 4500,
+        "MAE": 0.8439814194006879,
+        "RMSE": 1.0823576857518904,
+        "median_relative_error_pct": 0.5618960220667302,
+        "within_1pct_of_all": 68.60000000000001,
+        "within_5pct_of_all": 99.02222222222223,
+        "fuel_and_coolant_safe": 4500
+      },
+      "Joint": {
+        "n_requests": 4500,
+        "n_success": 4500,
+        "MAE": 0.7507426301473468,
+        "RMSE": 0.9336336047909515,
+        "median_relative_error_pct": 0.48401610238566223,
+        "within_1pct_of_all": 72.53333333333333,
+        "within_5pct_of_all": 98.64444444444445,
+        "fuel_and_coolant_safe": 4500
+      }
+    },
+    "turbine": {
+      "Domain-specific": {
+        "n_requests": 1250,
+        "n_success": 1215,
+        "MAE": 0.45165460010772734,
+        "RMSE": 0.5755813781258197,
+        "median_relative_error_pct": 0.28244807438874237,
+        "within_1pct_of_all": 95.36,
+        "within_5pct_of_all": 97.2
+      },
+      "Joint": {
+        "n_requests": 1250,
+        "n_success": 1211,
+        "MAE": 0.49781438333313305,
+        "RMSE": 0.65170836119609,
+        "median_relative_error_pct": 0.31425637622645786,
+        "within_1pct_of_all": 92.64,
+        "within_5pct_of_all": 96.88
+      }
+    },
+    "generator": {
+      "Domain-specific": {
+        "n_requests": 91,
+        "n_success": 91,
+        "MAE": 0.7428418131868133,
+        "RMSE": 1.0028590615393538,
+        "median_relative_error_pct": 20.964000000000006
+      },
+      "Joint": {
+        "n_requests": 91,
+        "n_success": 91,
+        "MAE": 0.6222259670329671,
+        "RMSE": 0.8208793458199781,
+        "median_relative_error_pct": 16.37931
+      }
+    }
+  },
+  "fig3": {
+    "olmo_cpt_sft": {
+      "silhouette_embedding": 0.6987640261650085,
+      "silhouette_final": 0.8878690004348755,
+      "pairwise_final": {
+        "silhouette_nuclear_gas": 0.8952773809432983,
+        "silhouette_nuclear_hydro": 0.8855258226394653,
+        "silhouette_gas_hydro": 0.8871719241142273
+      },
+      "cka_final": {
+        "nuclear": 0.823180079460144,
+        "gas": 0.7494261264801025,
+        "hydro": 0.7200652956962585
+      }
+    },
+    "olmo_base": {
+      "silhouette_embedding": 0.6987577080726624,
+      "silhouette_final": 0.9164272546768188,
+      "pairwise_final": {
+        "silhouette_nuclear_gas": 0.9108880162239076,
+        "silhouette_nuclear_hydro": 0.9220183491706848,
+        "silhouette_gas_hydro": 0.9252930879592896
+      }
+    },
+    "granite_cpt_sft": {
+      "silhouette_embedding": 0.6832789182662964,
+      "silhouette_final": 0.8027058243751526,
+      "pairwise_final": {
+        "silhouette_nuclear_gas": 0.7955794930458069,
+        "silhouette_nuclear_hydro": 0.826109766960144,
+        "silhouette_gas_hydro": 0.7877070307731628
+      },
+      "cka_final": {
+        "nuclear": 0.5072170495986938,
+        "gas": 0.4685520827770233,
+        "hydro": 0.7666374444961548
+      }
+    },
+    "granite_base": {
+      "silhouette_embedding": 0.6832787990570068,
+      "silhouette_final": 0.8762369155883789,
+      "pairwise_final": {
+        "silhouette_nuclear_gas": 0.866466224193573,
+        "silhouette_nuclear_hydro": 0.8756719827651978,
+        "silhouette_gas_hydro": 0.8935077786445618
+      }
+    }
+  },
+  "fig4": {
+    "OLMo joint": {
+      "requests": 455,
+      "parse_success": 455,
+      "duration_min": 53.60666666666666,
+      "median_loop_period_s": 7.0,
+      "model_latency_mean_s": 4.861989010989011,
+      "model_latency_max_s": 6.155,
+      "MAE_mW": 0.4103238197802198,
+      "RMSE_mW": 0.596629163569705,
+      "median_relative_error_pct": 9.648500000000004,
+      "within_20pct": 75.38461538461539,
+      "ge_0p5mW_median_relative_error_pct": 8.833887500000003,
+      "ge_0p5mW_within_20pct": 78.9041095890411,
+      "MAE_by_request_position_mW": [
+        0.6222259670329671,
+        0.39683676923076916,
+        0.3440035934065934,
+        0.3353133846153846,
+        0.35323938461538457
+      ],
+      "segments_reaching_0p2mW_pct": 68.13186813186813,
+      "median_time_to_0p2mW_s": 13.750000000000028,
+      "max_pressure_psi": 3.211364,
+      "median_outcome_window_power_std_mW": 0.119564,
+      "actuator_response_90pct_median_s": 0.30012689150002814,
+      "actuator_response_n": 84
+    },
+    "Granite joint": {
+      "requests": 455,
+      "parse_success": 455,
+      "duration_min": 61.37833333333333,
+      "median_loop_period_s": 8.099999999999909,
+      "model_latency_mean_s": 5.884920879120879,
+      "model_latency_max_s": 7.437,
+      "MAE_mW": 0.20728371428571432,
+      "RMSE_mW": 0.3555278083852851,
+      "median_relative_error_pct": 4.5961,
+      "within_20pct": 83.07692307692308,
+      "ge_0p5mW_median_relative_error_pct": 3.668724999999995,
+      "ge_0p5mW_within_20pct": 91.5068493150685,
+      "MAE_by_request_position_mW": [
+        0.4681071758241759,
+        0.1514267472527472,
+        0.14354609890109893,
+        0.1398959340659341,
+        0.13344261538461538
+      ],
+      "segments_reaching_0p2mW_pct": 90.10989010989012,
+      "median_time_to_0p2mW_s": 15.850000000000023,
+      "max_pressure_psi": 3.140455,
+      "median_outcome_window_power_std_mW": 0.113182,
+      "actuator_response_90pct_median_s": 0.3001250810000329,
+      "actuator_response_n": 86
+    }
+  },
+  "edfig3": {
+    "olmo_cpt_sft": {
+      "domain_probe_min_balanced_accuracy": 1.0,
+      "objective_probe_min_R2_depth_ge_0.6_nuclear": 0.998072690268577,
+      "objective_probe_test_n_nuclear": 893,
+      "objective_probe_min_R2_depth_ge_0.6_gas": 0.9944554753799228,
+      "objective_probe_test_n_gas": 254,
+      "perturbation_median_delta_logprob": {
+        "mask_target": -1.7819480299949646,
+        "target_minus": -0.6269350051879883,
+        "target_plus": -0.648661732673645
+      }
+    },
+    "olmo_sft_only": {
+      "domain_probe_min_balanced_accuracy": 1.0,
+      "objective_probe_min_R2_depth_ge_0.6_nuclear": 0.9969283451779531,
+      "objective_probe_test_n_nuclear": 893,
+      "objective_probe_min_R2_depth_ge_0.6_gas": 0.9972576257328684,
+      "objective_probe_test_n_gas": 254,
+      "perturbation_median_delta_logprob": {
+        "mask_target": -2.9820667505264282,
+        "target_minus": -0.45482081174850464,
+        "target_plus": -0.4215815961360931
+      }
+    },
+    "granite_cpt_sft": {
+      "domain_probe_min_balanced_accuracy": 1.0,
+      "objective_probe_min_R2_depth_ge_0.6_nuclear": 0.9941188366668172,
+      "objective_probe_test_n_nuclear": 893,
+      "objective_probe_min_R2_depth_ge_0.6_gas": 0.9921582910708702,
+      "objective_probe_test_n_gas": 254,
+      "perturbation_median_delta_logprob": {
+        "mask_target": -1.4932279586791992,
+        "target_minus": -1.48478302359581,
+        "target_plus": -1.477472573518753
+      }
+    }
+  }
+}

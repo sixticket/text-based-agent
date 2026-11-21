@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1120" height="740" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1120 740" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1120" height="740"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-740)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="38" y="696" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1392) scale(1,-1)">Hydraulic testbed architecture (as used in the study)</text>
+			<text x="38" y="673" style="font-family: Helvetica; font-size: 10px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1346) scale(1,-1)">Closed-loop micro-hydro generator; the pump is the only actuator, six channels are measured</text>
+			<path d="M 38,660 L 1082,660 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="38" y="480" width="122" height="72" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="73.6285" y="532" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Reservoir</text>
+			<text x="71.36225" y="515" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1030) scale(1,-1)">Supply / return</text>
+			<rect x="200" y="480" width="118" height="72" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="243.721" y="532" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Pump</text>
+			<text x="232.07625000000002" y="515" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1030) scale(1,-1)">GPIO18 PWM</text>
+			<text x="234.66875" y="504" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1008) scale(1,-1)">via BTS7960</text>
+			<rect x="358" y="480" width="130" height="72" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="390.9075" y="532" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Flow sensor</text>
+			<text x="406.2295" y="515" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1030) scale(1,-1)">YF-S201</text>
+			<text x="394.18075" y="504" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1008) scale(1,-1)">GPIO17 pulses</text>
+			<rect x="528" y="480" width="132" height="72" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="560.9835" y="532" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Pressure tee</text>
+			<text x="561.1645" y="515" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1030) scale(1,-1)">0-100 PSI sensor</text>
+			<text x="569.43075" y="504" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1008) scale(1,-1)">ADS1115 A0</text>
+			<rect x="700" y="480" width="128" height="72" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="738.623" y="532" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Ball valve</text>
+			<text x="744.39475" y="515" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1030) scale(1,-1)">Fully open</text>
+			<rect x="868" y="480" width="150" height="72" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="908.163" y="532" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Micro turbine</text>
+			<text x="917.4915" y="515" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1030) scale(1,-1)">DC generator</text>
+			<text x="919.61225" y="504" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,1008) scale(1,-1)">47 ohm load</text>
+			<polyline points="160 516, 200 516" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd;"/>
+			<polygon points="200 516, 193.0718 520, 193.0718 512" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<polyline points="318 516, 358 516" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd;"/>
+			<polygon points="358 516, 351.0718 520, 351.0718 512" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<polyline points="488 516, 528 516" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd;"/>
+			<polygon points="528 516, 521.0718 520, 521.0718 512" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<polyline points="660 516, 700 516" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd;"/>
+			<polygon points="700 516, 693.0718 520, 693.0718 512" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<polyline points="828 516, 868 516" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd;"/>
+			<polygon points="868 516, 861.0718 520, 861.0718 512" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<polyline points="1018 516, 1065 516, 1065 250, 99 250, 99 480" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.6; fill: None; fill-rule: evenodd;"/>
+			<polygon points="99 480, 95 473.0718, 103 473.0718" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<text x="542.74" y="234" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,468) scale(1,-1)">Return to reservoir</text>
+			<polyline points="594 480, 594 402" style="stroke: rgb(46%,33%,64%); stroke-linecap: butt; stroke-width: 2.0; fill: None; fill-rule: evenodd;"/>
+			<polygon points="594 402, 598 408.9282, 590 408.9282" style="stroke: rgb(46%,33%,64%); stroke-linecap: butt; stroke-width: 1; fill: rgb(46%,33%,64%); fill-rule: evenodd;"/>
+			<rect x="525" y="330" width="138" height="70" rx="7" ry="7" style="stroke: rgb(46%,33%,64%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(97%,96%,98%); fill-rule: evenodd;"/>
+			<text x="550.8965000000001" y="380" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(46%,33%,64%); stroke:none;" transform="translate(0,760) scale(1,-1)">Pressure sensor</text>
+			<text x="568.01125" y="363" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,726) scale(1,-1)">5 V, 0.5-4.5 V</text>
+			<text x="565.41875" y="352" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,704) scale(1,-1)">10k/22k divider</text>
+			<polyline points="943 480, 943 402" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 2.0; fill: None; fill-rule: evenodd;"/>
+			<polygon points="943 402, 947 408.9282, 939 408.9282" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,66%); fill-rule: evenodd;"/>
+			<rect x="868" y="330" width="150" height="70" rx="7" ry="7" style="stroke: rgb(9%,41%,66%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(95%,97%,99%); fill-rule: evenodd;"/>
+			<text x="924.355" y="380" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,41%,66%); stroke:none;" transform="translate(0,760) scale(1,-1)">INA219</text>
+			<text x="896.9385" y="363" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,726) scale(1,-1)">Turbine voltage / current</text>
+			<text x="925.9915" y="352" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,704) scale(1,-1)">I2C 0x40</text>
+			<rect x="38" y="104" width="1042" height="86" rx="7" ry="7" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="56" y="166" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,332) scale(1,-1)">Operating envelope of the measurement campaign (10,000 operations)</text>
+			<text x="56" y="143" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,286) scale(1,-1)">Pump PWM</text>
+			<text x="56" y="122" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,244) scale(1,-1)">0-100 %</text>
+			<text x="261" y="143" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,286) scale(1,-1)">Flow</text>
+			<text x="261" y="122" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,244) scale(1,-1)">0-4.6 L/min</text>
+			<text x="466" y="143" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,286) scale(1,-1)">Pressure</text>
+			<text x="466" y="122" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,244) scale(1,-1)">up to 3.7 PSI</text>
+			<text x="671" y="143" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,286) scale(1,-1)">Electrical power</text>
+			<text x="671" y="122" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,244) scale(1,-1)">up to 14 mW</text>
+			<text x="876" y="143" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,286) scale(1,-1)">Sampling</text>
+			<text x="876" y="122" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,244) scale(1,-1)">10 Hz, 2 s operations</text>
+			<path d="M 38,34 L 1082,34 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="38" y="17" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,34) scale(1,-1)">Fig. 1. Hydraulic topology and operating envelope. Action: pump PWM. State: PWM, flow, pressure, turbine voltage, generator current, electrical power.</text>
+			<text x="1015.853" y="17" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,41%,46%); stroke:none;" transform="translate(0,34) scale(1,-1)">Figure set page 1</text>
+		</g>
+	</g>
+</svg>

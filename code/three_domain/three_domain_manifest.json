@@ -1,0 +1,51 @@
+{
+  "seed": 42,
+  "domains": {
+    "nuclear": {
+      "train": {
+        "records": 8000,
+        "id_sha256": "fecdf3ef334dafcf5128623ba5405edc504f034843fbd7cf08b24164e1264e67"
+      },
+      "validation": {
+        "records": 2000,
+        "id_sha256": "07d2bc5dc440b16b6da1bddfda53da2f3cef41dd7ef3674122eded04c9ee4984"
+      }
+    },
+    "gas": {
+      "train": {
+        "records": 8000,
+        "id_sha256": "9707005aeaebf592a5739d76be32a2156806822ec02ffc210eabc39fc966bec8"
+      },
+      "validation": {
+        "records": 2000,
+        "id_sha256": "35ddbbcaca4ea0290dded5ec4a8c8aa0f4c6862abc814c66320a4977e1052f85"
+      }
+    },
+    "hydro": {
+      "train": {
+        "records": 8000,
+        "id_sha256": "a5d0ee3b1231d33b876603a5e8738941f0e9564cbdb1c48cef1375686b29011e"
+      },
+      "validation": {
+        "records": 2000,
+        "id_sha256": "671944de9249f9acb732dca6545a065c359799818c71ebb43e6c8994e5de592d"
+      }
+    }
+  },
+  "train": {
+    "records": 24000,
+    "domain_counts": {
+      "gas": 8000,
+      "hydro": 8000,
+      "nuclear": 8000
+    }
+  },
+  "validation": {
+    "records": 6000,
+    "domain_counts": {
+      "gas": 2000,
+      "hydro": 2000,
+      "nuclear": 2000
+    }
+  }
+}

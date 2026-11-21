@@ -1,0 +1,77 @@
+{
+ "cpt_steps": 346,
+ "sft_steps": 4500,
+ "cpt_hours": 0.86,
+ "sft_hours": 25.1,
+ "sft_best_step": 4400,
+ "sft_best": 0.5361,
+ "train_records": 24000,
+ "val_records": 6000,
+ "records_per_domain": {
+  "nuclear": 10000,
+  "gas": 10000,
+  "hydro": 10000
+ },
+ "reactor_corpus_records": 10000,
+ "reactor_corpus_dur_range": [
+  3.01,
+  40.0
+ ],
+ "reactor_requests": 4500,
+ "reactor_success": 4500,
+ "reactor_target_range": [
+  20.04,
+  239.98
+ ],
+ "turbine_wedge": {
+  "fuel_per_water_min": 0.03379,
+  "fuel_per_water_max": 0.06254
+ },
+ "turbine_requests": 1250,
+ "turbine_success": 1211,
+ "turbine_recompute_max_abs_diff_MW": 1.4210854715202004e-13,
+ "turbine_target_range": [
+  60.29,
+  224.57
+ ],
+ "generator_corpus": 10000,
+ "generator_requests": 455,
+ "generator_invalid": 0,
+ "generator_mae": 0.41,
+ "generator_first_mae": 0.62,
+ "generator_param_updates": 0,
+ "generator_minutes": 53.6,
+ "generator_median_period": 7.0,
+ "generator_latency_mean": 4.86,
+ "generator_max_pressure": 3.21,
+ "picks": {
+  "reactor": 2024,
+  "turbine": 684,
+  "generator_b": 25,
+  "generator_c": 375
+ },
+ "stream_samples": 32199,
+ "segment": {
+  "idx": 375,
+  "from_mW": 1.0,
+  "to_mW": 10.0,
+  "pwm": [
+   98.0,
+   96.0,
+   94.0,
+   94.0,
+   94.0
+  ],
+  "latency": [
+   5.0,
+   5.1,
+   5.1,
+   5.2,
+   5.2
+  ]
+ },
+ "act_layer16_range": [
+  -1.3912,
+  1.399
+ ]
+}

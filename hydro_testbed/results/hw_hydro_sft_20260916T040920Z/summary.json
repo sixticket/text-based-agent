@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "model": "../hydro/training_outputs_state/trained_model/hydro/sft/final",
+  "requests": 455,
+  "levels_mW": [
+    0.05,
+    0.2,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0
+  ],
+  "invalid_outputs": 0,
+  "saturated_requests": 43,
+  "power_error_mW": {
+    "MAE": 0.4113172,
+    "RMSE": 0.6298401456726256,
+    "median": 0.202807,
+    "max": 2.686359,
+    "bias": 0.2681310505494506
+  },
+  "first_request_after_change": {
+    "n": 91,
+    "MAE_mW": 0.7428418131868131,
+    "MAE_up_mW": 0.8752229565217392,
+    "MAE_down_mW": 0.6075188666666667
+  },
+  "settling": {
+    "tolerance_mW": 0.2,
+    "segments": 91,
+    "settled_fraction": 0.6813186813186813,
+    "median_settling_s": 13.400000000000091,
+    "max_settling_s": 33.5
+  },
+  "model_seconds": {
+    "mean": 4.782413186813187,
+    "max": 6.048
+  },
+  "parameters_updated": false,
+  "worst_transitions": [
+    {
+      "from": 0.05,
+      "to": 2.0,
+      "abs_error_mW": 2.686
+    },
+    {
+      "from": 0.05,
+      "to": 1.0,
+      "abs_error_mW": 2.651
+    },
+    {
+      "from": 0.05,
+      "to": 4.0,
+      "abs_error_mW": 2.557
+    },
+    {
+      "from": 8.0,
+      "to": 2.0,
+      "abs_error_mW": 1.99
+    },
+    {
+      "from": 0.2,
+      "to": 8.0,
+      "abs_error_mW": 1.932
+    }
+  ]
+}

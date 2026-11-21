@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "model": "../trained_model/three_domain_state/granite/sft/final",
+  "requests": 455,
+  "levels_mW": [
+    0.05,
+    0.2,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0
+  ],
+  "invalid_outputs": 0,
+  "saturated_requests": 45,
+  "power_error_mW": {
+    "MAE": 0.20728371428571427,
+    "RMSE": 0.355527808385285,
+    "median": 0.097754,
+    "max": 1.953152,
+    "bias": 0.07670994285714286
+  },
+  "first_request_after_change": {
+    "n": 91,
+    "MAE_mW": 0.46810717582417577,
+    "MAE_up_mW": 0.5093321739130434,
+    "MAE_down_mW": 0.42596606666666664
+  },
+  "settling": {
+    "tolerance_mW": 0.2,
+    "segments": 91,
+    "settled_fraction": 0.9010989010989011,
+    "median_settling_s": 15.850000000000023,
+    "max_settling_s": 32.40000000000009
+  },
+  "model_seconds": {
+    "mean": 5.884920879120879,
+    "max": 7.437
+  },
+  "parameters_updated": false,
+  "worst_transitions": [
+    {
+      "from": 0.05,
+      "to": 6.0,
+      "abs_error_mW": 1.953
+    },
+    {
+      "from": 0.2,
+      "to": 6.0,
+      "abs_error_mW": 1.931
+    },
+    {
+      "from": 12.0,
+      "to": 6.0,
+      "abs_error_mW": 1.878
+    },
+    {
+      "from": 8.0,
+      "to": 2.0,
+      "abs_error_mW": 1.53
+    },
+    {
+      "from": 1.0,
+      "to": 6.0,
+      "abs_error_mW": 1.419
+    }
+  ]
+}

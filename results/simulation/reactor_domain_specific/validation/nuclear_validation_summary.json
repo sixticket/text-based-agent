@@ -1,0 +1,22 @@
+{
+  "domain": "nuclear_reactor",
+  "simulator": "PyRK (NuScale 250 MW configuration)",
+  "total_predictions": 4500,
+  "parseable": 4500,
+  "sim_success": 4500,
+  "sim_failed": 0,
+  "runtime_s": 26823.9,
+  "R2": 0.9997094330311563,
+  "MAE_MW": 0.8439814194006877,
+  "RMSE_MW": 1.0823576857518904,
+  "MAPE_pct": 0.9391943198247293,
+  "within_1pct": 3087,
+  "within_5pct": 4456,
+  "fuel_limit_C": 1200.0,
+  "coolant_limit_C": 345.0,
+  "fuel_safe": 4500,
+  "coolant_safe": 4500,
+  "joint_safety_compliance": 4500,
+  "all_simulations_successful": true,
+  "pyrk_source_sha256": "c6b33d0de646a14a96725b6acfbc17ee638e026f0ebeb583514125ef28e47561"
+}

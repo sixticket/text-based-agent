@@ -1,0 +1,21 @@
+{
+  "experiment": "SFT_hydro_double_loss",
+  "timestamp": "2026-09-10T09:42:06.831507",
+  "initial_model": "/work/hdd/bhqp/yplee/hydro_testbed/training_outputs_state/trained_model/hydro/cpt/final",
+  "dataset": "/work/hdd/bhqp/yplee/hydro_testbed/training_outputs_state/train_data/hydro_sft_dataset",
+  "train_records": 8000,
+  "validation_records": 2000,
+  "numerical_loss_weight": 2.0,
+  "numerical_token_count": 1110,
+  "best_checkpoint": "/work/hdd/bhqp/yplee/hydro_testbed/training_outputs_state/trained_model/hydro/sft/final",
+  "best_metric": 0.6916955709457397,
+  "best_global_step": 1500,
+  "train_metrics": {
+    "train_runtime": 16727.427,
+    "train_samples_per_second": 1.435,
+    "train_steps_per_second": 0.09,
+    "total_flos": 2.031139292184576e+18,
+    "train_loss": 2.761325695514679,
+    "epoch": 3.0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "experiment": "CPT_hydro",
+  "timestamp": "2026-09-09T00:54:36.035026",
+  "base_model": "/work/hdd/bhqp/yplee/last_experiment/olmo3_7b/model_weights",
+  "dataset": "/work/hdd/bhqp/yplee/hydro_testbed/training_outputs_state/train_data/hydro_cpt_dataset",
+  "train_chunks": 863,
+  "validation_chunks": 216,
+  "best_checkpoint": "/work/hdd/bhqp/yplee/hydro_testbed/training_outputs_state/trained_model/hydro/cpt/final",
+  "best_metric": 0.6596477031707764,
+  "best_global_step": 108,
+  "train_metrics": {
+    "train_runtime": 890.7647,
+    "train_samples_per_second": 1.938,
+    "train_steps_per_second": 0.121,
+    "total_flos": 1.4607276742960742e+17,
+    "train_loss": 0.7400327628409421,
+    "epoch": 2.0
+  }
+}

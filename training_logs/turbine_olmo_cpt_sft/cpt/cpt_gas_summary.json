@@ -1,0 +1,29 @@
+{
+  "experiment": "CPT_gas",
+  "timestamp": "2026-08-31T02:12:13.096894",
+  "model": "/work/hdd/bhqp/yplee/last_experiment/olmo3_7b/model_weights",
+  "hyperparameters": {
+    "max_seq_len": 2048,
+    "batch_size": 2,
+    "grad_accum": 8,
+    "effective_batch_size": 16,
+    "learning_rate": 2e-05,
+    "num_epochs": 2,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "lr_scheduler": "cosine",
+    "optimizer": "adamw_torch",
+    "precision": "bf16",
+    "seed": 42
+  },
+  "dataset": {
+    "train_chunks": 681,
+    "val_chunks": 170
+  },
+  "results": {
+    "train_loss": 0.676776,
+    "train_runtime_s": 601.1,
+    "train_samples_per_sec": 2.27,
+    "total_steps": 86
+  }
+}
