@@ -1,4 +1,4 @@
-# A shared language-based operating intelligence for energy systems
+# A multi-domain physical AI agent for operating energy systems
 
 Code and data for the paper. One open-weight language model, adapted by continued pre-training
 (CPT) and supervised fine-tuning (SFT) on textual operating records, generates numerical control
@@ -33,9 +33,9 @@ python figures/make_figures.py      # -> figures/out/*.pdf and figures/out/paper
 | Fig. 2 | `figures/make_figures.py` | `results/simulation/`, `hydro_testbed/results/` (first request of each segment) |
 | Fig. 3 | `figures/make_figures.py` | `results/representations/` |
 | Fig. 4 | `figures/make_figures.py` | `hydro_testbed/results/hw_three_domain_state_{olmo,granite}_sft_*` |
-| Extended Data Fig. 1 | `figures/make_figures.py` | `hydro_testbed/results/` |
-| Extended Data Fig. 2 | `figures/make_figures.py` | `figures/hardware_drawings/` |
-| Extended Data Fig. 3 | `figures/make_figures.py` | `results/probes_perturbation/` |
+| Supplementary Fig. 1 | `figures/make_figures.py` | `hydro_testbed/results/` |
+| Supplementary Fig. 2 | `figures/make_figures.py` | `figures/hardware_drawings/` |
+| Supplementary Fig. 3 | `figures/make_figures.py` | `results/probes_perturbation/` |
 
 The checks of the generated explanations and of the closed-loop PWM changes reported in the Results
 are reproduced by a second script. It reads only files in this repository, needs no third-party
@@ -50,11 +50,11 @@ python analysis/explanation_checks.py
 | Model | Training data | Training code | Results |
 |---|---|---|---|
 | Joint OLMo, CPT→SFT | 24,000 / 6,000 records, three systems | `code/three_domain/` | all figures |
-| Joint OLMo, SFT only | same | `code/three_domain/` | Extended Data Fig. 3 |
-| Joint Granite, CPT→SFT | same | `code/three_domain/`, `code/granite/` | Figs. 3–4, Extended Data Fig. 3 |
+| Joint OLMo, SFT only | same | `code/three_domain/` | Supplementary Fig. 3 |
+| Joint Granite, CPT→SFT | same | `code/three_domain/`, `code/granite/` | Figs. 3–4, Supplementary Fig. 3 |
 | Reactor-only OLMo, CPT→SFT | 8,000 / 2,000 | `code/olmo/cpt/`, `code/olmo/nuclear/` | Fig. 2a–c |
 | Turbine-only OLMo, CPT→SFT | 8,000 / 2,000 | `code/olmo/cpt/`, `code/olmo/gas/` | Fig. 2d–f |
-| Generator-only OLMo, CPT→SFT | 8,000 / 2,000 | `code/hydro_testbed/` | Fig. 2g–i, Extended Data Fig. 1 |
+| Generator-only OLMo, CPT→SFT | 8,000 / 2,000 | `code/hydro_testbed/` | Fig. 2g–i, Supplementary Fig. 1 |
 
 Training logs (loss curves, selected checkpoint, configuration) for each model are in
 `training_logs/`.

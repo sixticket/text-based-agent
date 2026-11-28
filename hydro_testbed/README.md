@@ -1,7 +1,7 @@
 # Hydraulic-electric generator testbed
 
 `run_hydro.py` runs the online evaluation reported in the paper (Fig. 1c, Fig. 2g–i, Fig. 4,
-Extended Data Fig. 1). The frozen model drives the pump. A Raspberry Pi streams sensors at
+Supplementary Fig. 1). The frozen model drives the pump. A Raspberry Pi streams sensors at
 10 Hz without pause; for each requested target power the host takes the latest 1 s of the
 stream as the state, calls the model once (greedy), applies the PWM immediately, and reads the
 outcome from the 1 s window ending 2 s after application. That window is the next state.

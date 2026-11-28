@@ -2,4 +2,4 @@ numpy>=1.26
 pandas>=2.0
 matplotlib>=3.8
 scikit-learn>=1.4
-pymupdf>=1.24  # optional, Extended Data Fig. 2 only
+pymupdf>=1.24  # optional, Supplementary Fig. 2 only
